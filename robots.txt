@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yallaroll.al-mawali.com/sitemap.xml
